@@ -1,6 +1,14 @@
 
 # 🚨 Mindam (민담)
 
+### 🔗 Repositories
+
+Frontend | [mindam-frontend](https://github.com/team-ssaika/mindam-frontend)  
+Backend | [mindam-backend](https://github.com/team-ssaika/mindam-backend)  
+AI | [mindam-ai](https://github.com/team-ssaika/mindam-ai)
+
+---
+
 "제보는 쉽게, 처리는 편리하게"  
 생활 속 위험과 불편을 시민이 빠르게 제보하고, 담당자는 AI가 정리한 정보를 바탕으로 효율적으로 처리할 수 있도록 만든 모바일 민원 제보 서비스, **민담(Mindam)** 입니다.
 
@@ -13,14 +21,6 @@
 
 
 ![민담 프리뷰](README_IMG/preview.png)
-
-
-## 🔗 Repositories
-
-- Frontend: <https://github.com/team-ssaika/mindam-frontend>
-- Backend: <https://github.com/team-ssaika/mindam-backend>
-- AI: <https://github.com/team-ssaika/mindam-ai>
-
 
 
 ## 👥 Team Members
